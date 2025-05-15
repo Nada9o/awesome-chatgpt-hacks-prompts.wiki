@@ -44,6 +44,22 @@ Want to get my Genius Prompt?
 👉 [Buy the e-book](https://promptengneer.gumroad.com/l/best-aI-writer)
 
 ---
+## Turn Your Ideas Into Income!
+
+📌Best ChatGPT Prompt to Create Courses on Any Topic — in Just 10 Minutes! ([Download the Prompt](https://promptengneer.gumroad.com/l/BestChatGPTPrompt))
+
+
+---
+## Build the perfect prompt every time.
+
+📌This ChatGPT Prompt Improves Any Prompt! ([Download the Prompt](https://promptengneer.gumroad.com/l/lijwma))
+
+---
+## The Genius Image Prompt Formula (Use this with MidJourney, Stable Diffusion, Leonardo AI, DALL·E 3, or any AI art generator)
+
+([Download the Prompt](https://promptengneer.gumroad.com/l/gfxzv))
+
+---
 
 ## Life-Changing AI Prompts - Work Smarter, Not Harder! 💡
 ### 1. Instantly Summarize Long Documents
